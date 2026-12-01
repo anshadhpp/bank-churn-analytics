@@ -105,7 +105,7 @@ A rule-based score from 0 to 8 built from the three drivers: complaints (0-3 poi
 
 ```
 sql/        four scripts, run in order
-powerbi/    Power BI report file
+power bi/    Power BI report file
 images/     report screenshots
 data/       instructions for getting the dataset (CSV not included)
 ```
