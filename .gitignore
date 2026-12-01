@@ -1,0 +1,15 @@
+# Raw data: never commit (synthetic, but contains names, addresses and phone numbers)
+data/*.csv
+*.csv
+# Power BI temp and backup files
+*.pbix.bak
+*.pbi_tmp
+.pbi/
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+# Credentials: never commit
+.env
+*.pgpass
