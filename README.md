@@ -2,7 +2,7 @@
 
 An end-to-end analysis of why bank customers leave and which active customers to contact first. The SQL work is done in PostgreSQL in three layers, and the results are presented in a three-page Power BI report.
 
-![Executive overview](images/page1-executive-overview.png)
+![Executive overview](images/page1-executive-overview.png.png)
 
 ## Business question
 
@@ -72,8 +72,8 @@ A rule-based score from 0 to 8 built from the three drivers: complaints (0-3 poi
 | Churn drivers | Churn rate by any of 11 dimensions, with a slicer to switch between them |
 | Risk and action | Risk tier validation, priority customer list, recommended actions |
 
-![Churn drivers](images/page2-churn-drivers.png)
-![Risk and action](images/page3-risk-and-action.png)
+![Churn drivers](images/page2-churn-drivers.png.png)
+![Risk and action](images/page3-risk-and-action.png.png)
 
 ## Recommendations
 
