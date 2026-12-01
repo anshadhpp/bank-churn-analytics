@@ -93,7 +93,7 @@ A rule-based score from 0 to 8 built from the three drivers: complaints (0-3 poi
 
 ## How to reproduce
 
-1. Download the CSV (see `data/README.md`).
+1. Download the CSV (see `data/data-README.md`).
 2. Create a PostgreSQL database named `bank_churn`.
 3. Run `sql/01_create_raw.sql`.
 4. Load the CSV into `raw.botswana_bank_customers`. Use the pgAdmin import wizard, or edit the path in `sql/02_load_raw.sql` and run it from psql. Check the count is 115,640.
